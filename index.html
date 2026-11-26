@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مناقيشو | مطعم ومخبز للمناقيش والمعجنات والحلويات الشرقية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- الشريط العلوي -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo-box" id="navBrand">
+        <span class="logo-badge" data-i18n="brandName">مناقيشو</span>
+        <small data-i18n="brandSub">مطعم ومخبز</small>
+      </a>
+
+      <nav class="nav-links" aria-label="القائمة الرئيسية">
+        <a href="#home" data-i18n="navHome">الرئيسية</a>
+        <a href="#menu" data-i18n="navMenu">المنيو</a>
+        <a href="#about" data-i18n="navAbout">من نحن</a>
+        <a href="#branches" data-i18n="navBranches">الفروع</a>
+        <a href="#contact" data-i18n="navContact">تواصل</a>
+        <button type="button" class="admin-trigger" id="openAdminBtn" data-i18n="navAdmin">لوحة التحكم والمحاسبة</button>
+        <button type="button" class="lang-btn" id="langToggle">EN</button>
+      </nav>
+
+      <div class="nav-right-actions">
+        <a id="topWhatsappBtn" href="#" target="_blank" rel="noopener" class="btn-whatsapp-top" data-i18n="orderWhatsapp">
+          اطلب عبر واتساب
+        </a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="القائمة">☰</button>
+      </div>
+    </div>
+
+    <!-- قائمة الجوال المنسدلة -->
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#home" data-i18n="navHome">الرئيسية</a>
+      <a href="#menu" data-i18n="navMenu">المنيو</a>
+      <a href="#about" data-i18n="navAbout">من نحن</a>
+      <a href="#branches" data-i18n="navBranches">الفروع</a>
+      <a href="#contact" data-i18n="navContact">تواصل</a>
+      <button type="button" class="drawer-admin-btn" id="openAdminMobileBtn" data-i18n="navAdmin">لوحة التحكم والمحاسبة</button>
+      <button type="button" class="drawer-lang-btn" id="langToggleMobile">English (EN)</button>
+    </div>
+  </header>
+
+  <!-- القسم الرئيسي Hero -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="hero-pill" data-i18n="heroPill">نكهة دافئة من الفرن إليك مباشرة</span>
+        <h1 data-i18n="heroTitle">مناقيش ومعجنات طازة كل يوم</h1>
+        <p data-i18n="heroDesc">
+          عجينة محضّرة يومياً بعناية، مخبوزة على الأصول بأجود المكونات الطبيعية والزعتر البلدي والأجبان الفاخرة، مع تشكيلة مميزة من الفطائر والحلويات الشرقية.
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn-primary" data-i18n="seeMenu">شوف المنيو</a>
+          <a href="#branches" class="btn-outline" data-i18n="branchesHours">فروعنا وأوقات الدوام</a>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <div class="hero-image-card">
+          <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1000&q=80" alt="مناقيش ومعجنات مناقيشو" />
+          <div class="hero-caption" data-i18n="heroCaption">تُخبز طازجة عند الطلب • طابع بيتي أصيل</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- الأصناف الأكثر طلباً (4 كروت كما في المخطط المبدئي) -->
+  <section class="section best-sellers">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="bestTitle">الأصناف الأكثر طلباً</h2>
+        <p data-i18n="bestSub">اختيارات زبائننا المفضلة يومياً من الفرن</p>
+      </div>
+      <div class="grid-4" id="bestSellersGrid"></div>
+    </div>
+  </section>
+
+  <!-- صفحة من نحن + الفروع والخريطة + أوقات الدوام والتواصل -->
+  <section id="about" class="section info-strip">
+    <div class="container grid-3">
+      <div class="info-card">
+        <h3 data-i18n="aboutTitle">نبذة عن مناقيشو</h3>
+        <p data-i18n="aboutDesc">
+          مطعم ومخبز متخصص في تقديم المناقيش الشامية، المعجنات الهشة، الفطائر، والحلويات الشرقية بوصفات بيتية دافئة وجودة ثابتة كل يوم.
+        </p>
+        <ul class="mini-list">
+          <li data-i18n="aboutPoint1">عجينة طازجة تُحضّر فجر كل يوم</li>
+          <li data-i18n="aboutPoint2">زيت زيتون بكر وزعتر بلدي وأجبان مختارة</li>
+          <li data-i18n="aboutPoint3">تجهيز فوري للطلبات الفردية والولائم</li>
+        </ul>
+      </div>
+
+      <div id="branches" class="info-card">
+        <h3 data-i18n="branchesTitle">الفروع + الخريطة</h3>
+        <p data-i18n="branch1"><strong>الفرع الرئيسي:</strong> الرياض – حي الياسمين، طريق الملك عبدالعزيز</p>
+        <p data-i18n="branch2"><strong>فرع النخيل:</strong> الرياض – حي النخيل، شارع التخصصي</p>
+        <div class="map-embed">
+          <iframe
+            title="خريطة فروع مناقيشو"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=46.6300%2C24.7900%2C46.6800%2C24.8300&layer=mapnik"
+            loading="lazy">
+          </iframe>
+        </div>
+        <a href="https://maps.google.com/?q=24.8100,46.6550" target="_blank" rel="noopener" class="text-link" data-i18n="openMap">
+          افتح الموقع على خرائط جوجل ←
+        </a>
+      </div>
+
+      <div class="info-card">
+        <h3 data-i18n="hoursTitle">أوقات الدوام + التواصل</h3>
+        <p data-i18n="hoursWeek"><strong>السبت – الخميس:</strong> 6:30 ص – 12:00 م</p>
+        <p data-i18n="hoursFri"><strong>الجمعة:</strong> 1:00 ظ – 1:00 ص</p>
+        <p class="phone-line" id="displayPhoneLine">الهاتف / واتساب: +966500000000</p>
+        <p class="phone-line">البريد: orders@manakisho.sa</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- صفحة المنيو مقسمة حسب الأصناف -->
+  <section id="menu" class="section menu-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="menuTitle">المنيو</h2>
+        <p data-i18n="menuSub">اختر القسم واضغط «اطلب» لفتح واتساب باسم الصنف جاهزاً في الرسالة</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="tablist">
+        <button class="filter-btn active" data-filter="all" data-i18n="catAll">الكل</button>
+        <button class="filter-btn" data-filter="manakish" data-i18n="catManakish">مناقيش</button>
+        <button class="filter-btn" data-filter="pastries" data-i18n="catPastries">معجنات</button>
+        <button class="filter-btn" data-filter="pies" data-i18n="catPies">فطائر</button>
+        <button class="filter-btn" data-filter="sweets" data-i18n="catSweets">حلويات</button>
+        <button class="filter-btn" data-filter="drinks" data-i18n="catDrinks">مشروبات</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <!-- صفحة تواصل -->
+  <section id="contact" class="section contact-section">
+    <div class="container contact-grid">
+      <div class="contact-info-box">
+        <h2 data-i18n="contactTitle">تواصل معنا أو اطلب للمناسبات</h2>
+        <p data-i18n="contactDesc">نجهز طلبات الضيافة، الاجتماعات، والولائم طازجة في الموعد المحدد وبكميات تناسب مناسبتك.</p>
+        <a id="contactWhatsappBtn" href="#" target="_blank" rel="noopener" class="btn-primary" data-i18n="contactWaBtn">
+          محادثة فورية عبر واتساب
+        </a>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <h3 data-i18n="formTitle">أرسل استفسار أو طلب خاص</h3>
+        <input type="text" id="cName" placeholder="الاسم الكريم" required />
+        <input type="tel" id="cPhone" placeholder="رقم الجوال (05XXXXXXXX)" required />
+        <textarea id="cMsg" rows="3" placeholder="تفاصيل الطلب أو الاستفسار..." required></textarea>
+        <button type="submit" class="btn-olive" data-i18n="formSubmit">إرسال الرسالة</button>
+        <p class="form-feedback" id="contactFeedback"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- الفوتر -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p data-i18n="footerCopy">© 2026 مطعم ومخبز مناقيشو. جميع الحقوق محفوظة.</p>
+      <button type="button" class="footer-admin-link" id="footerAdminBtn" data-i18n="navAdmin">لوحة التحكم والمحاسبة</button>
+    </div>
+  </footer>
+
+  <!-- شريط واتساب السفلي للجوال -->
+  <div class="mobile-sticky-bar">
+    <a id="mobileWhatsappBtn" href="#" target="_blank" rel="noopener" data-i18n="orderWhatsapp">
+      اطلب عبر واتساب
+    </a>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- لوحة التحكم البسيطة + نظام المحاسبة المتكامل (Modal) -->
+  <!-- ========================================================= -->
+  <div class="modal-backdrop" id="adminModal" aria-hidden="true">
+    <div class="admin-panel">
+      <div class="admin-header">
+        <div>
+          <h2>لوحة تحكم مناقيشو & النظام المحاسبي</h2>
+          <p>إدارة المنيو والأسعار والصور بدون مبرمج + متابعة المبيعات والمصروفات والأرباح</p>
+        </div>
+        <button type="button" class="close-modal" id="closeAdminBtn" aria-label="إغلاق">✕</button>
+      </div>
+
+      <!-- تبويبات لوحة التحكم -->
+      <div class="admin-tabs">
+        <button type="button" class="admin-tab active" data-tab="menuManager">🍔 إدارة المنيو والأسعار</button>
+        <button type="button" class="admin-tab" data-tab="accounting">💰 نظام المحاسبة المتكامل</button>
+        <button type="button" class="admin-tab" data-tab="settings">⚙️ إعدادات المتجر والواتساب</button>
+      </div>
+
+      <!-- 1. تبويب إدارة المنيو بدون مبرمج -->
+      <div class="admin-tab-content active" id="tab-menuManager">
+        <form class="admin-form-grid" id="addItemForm">
+          <input type="text" id="itemNameAr" placeholder="اسم الصنف بالعربي (مثال: منقوشة لبنة)" required />
+          <input type="text" id="itemNameEn" placeholder="Item Name in English (e.g. Labneh Manakish)" required />
+          <select id="itemCategory" required>
+            <option value="manakish">مناقيش / Manakish</option>
+            <option value="pastries">معجنات / Pastries</option>
+            <option value="pies">فطائر / Pies</option>
+            <option value="sweets">حلويات / Sweets</option>
+            <option value="drinks">مشروبات / Drinks</option>
+          </select>
+          <input type="number" id="itemPrice" placeholder="السعر بالريال (مثال: 15)" min="1" step="0.5" required />
+          <input type="url" id="itemImgUrl" placeholder="رابط صورة الصنف (اختياري)" />
+          <label class="checkbox-label">
+            <input type="checkbox" id="itemBestSeller" />
+            <span>عرض في الأكثر طلباً</span>
+          </label>
+          <button type="submit" class="btn-primary">+ إضافة صنف للمنيو</button>
+        </form>
+
+        <div class="table-wrap">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>الصورة</th>
+                <th>الصنف (عربي / EN)</th>
+                <th>القسم</th>
+                <th>السعر (تعديل مباشر)</th>
+                <th>الأكثر طلباً</th>
+                <th>إجراء</th>
+              </tr>
+            </thead>
+            <tbody id="adminMenuTbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 2. تبويب نظام المحاسبة المتكامل -->
+      <div class="admin-tab-content" id="tab-accounting">
+        <!-- ملخص مالي فوري -->
+        <div class="kpi-grid">
+          <div class="kpi-card kpi-income">
+            <span>إجمالي المبيعات (الإيرادات)</span>
+            <strong id="kpiRevenue">0.00 ر.س</strong>
+          </div>
+          <div class="kpi-card kpi-expense">
+            <span>إجمالي المصروفات والتشغيل</span>
+            <strong id="kpiExpenses">0.00 ر.س</strong>
+          </div>
+          <div class="kpi-card kpi-profit">
+            <span>صافي الربح</span>
+            <strong id="kpiProfit">0.00 ر.س</strong>
+          </div>
+          <div class="kpi-card kpi-orders">
+            <span>عدد الفواتير / العمليات</span>
+            <strong id="kpiCount">0</strong>
+          </div>
+        </div>
+
+        <!-- تسجيل حركة مالية / فاتورة بيع أو مصروف -->
+        <form class="admin-form-grid" id="accountingForm">
+          <select id="txType" required>
+            <option value="income">فاتورة مبيعات / طلب (+)</option>
+            <option value="expense">مصروفات / مشتريات خامات (-)</option>
+          </select>
+          <input type="text" id="txTitle" placeholder="البيان (مثال: طلب 5 مناقيش زعتر أو شراء دقيق)" required />
+          <input type="number" id="txAmount" placeholder="المبلغ (ر.س)" min="0.5" step="0.5" required />
+          <select id="txMethod">
+            <option value="كاش">كاش / Cash</option>
+            <option value="مدى / شبكة">مدى / شبكة</option>
+            <option value="تحويل / واتساب">تحويل / طلب واتساب</option>
+          </select>
+          <button type="submit" class="btn-olive">تسجيل العملية المحاسبية</button>
+        </form>
+
+        <div class="accounting-toolbar">
+          <h4>سجل القيود والفواتير اليومية</h4>
+          <button type="button" class="btn-outline btn-sm" id="exportCsvBtn">تصدير كشف الحساب (CSV / Excel)</button>
+        </div>
+
+        <div class="table-wrap">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>التاريخ</th>
+                <th>النوع</th>
+                <th>البيان</th>
+                <th>طريقة الدفع</th>
+                <th>المبلغ</th>
+                <th>حذف</th>
+              </tr>
+            </thead>
+            <tbody id="accountingTbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 3. تبويب إعدادات رقم الواتساب -->
+      <div class="admin-tab-content" id="tab-settings">
+        <form class="settings-box" id="settingsForm">
+          <label for="waNumberInput">رقم واتساب استقبال الطلبات (بدون علامة + وبكود الدولة، مثال: 966500000000)</label>
+          <input type="text" id="waNumberInput" placeholder="966500000000" required />
+          <button type="submit" class="btn-primary">حفظ الإعدادات وتحديث كل أزرار الموقع</button>
+          <p class="form-feedback" id="settingsFeedback"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="JS/script.js"></script>
+</body>
+</html>
